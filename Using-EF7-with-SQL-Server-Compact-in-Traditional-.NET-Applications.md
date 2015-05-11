@@ -1,8 +1,8 @@
 # Using EF7 with SQL Server Compact in Traditional .NET Applications
 
-You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/api/v2/** but the code base is rapidly changing and we do not maintain up-to-date documentation for getting started.
+You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but the code base is rapidly changing and we do not maintain up-to-date documentation for getting started.
 
-You can find nightly builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/api/v2** 
+You can find nightly builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** 
 
 Configure the NuGet Package Manager to point to these two feeds.
 
