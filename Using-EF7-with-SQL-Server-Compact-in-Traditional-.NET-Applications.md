@@ -22,6 +22,7 @@ PM> Install-Package EntityFramework.SqlServerCompact –Pre
 Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too). Note that currently IDENTITY Ids are not supported.
 
 ```csharp
+using System;
 using System.Collections.Generic;
 using Microsoft.Data.Entity;
 
