@@ -4,7 +4,7 @@
 
 You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but the code base is rapidly changing and we do not maintain up-to-date documentation for getting started.
 
-You can find nightly builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** 
+You can find CI builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** 
 
 Configure the NuGet Package Manager to point to these two feeds.
 
