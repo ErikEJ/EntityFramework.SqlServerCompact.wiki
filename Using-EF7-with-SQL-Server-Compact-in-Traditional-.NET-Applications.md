@@ -94,7 +94,7 @@ namespace Sample
         {
             using (var db = new BloggingContext())
             {
-                db.Blogs.Add(new Blog { Id = Guid.NewGuid(), Url = "http://erikej.blogspot.com" });
+                db.Blogs.Add(new Blog { BlogId = Guid.NewGuid(), Url = "http://erikej.blogspot.com" });
                 db.SaveChanges();
 
                 foreach (var blog in db.Blogs)
