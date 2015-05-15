@@ -2,16 +2,16 @@
 
 ## Using EF7 with SQL Server Compact in Traditional .NET Applications
 
-You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but the code base is rapidly changing and we do not maintain up-to-date documentation for getting started.
+You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but beware that the code base is rapidly changing.
 
-You can find CI builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** 
+You can find CI builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** - CI builds mean that each Merge with passing tests will be published to the MyGet feed.
 
-Configure the NuGet Package Manager to point to these two feeds.
+Configure the NuGet Package Manager in Visual Studio 2015 to point to these two feeds.
 
 ## You need Visual Studio 2015 RC or later
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
 
-## Install Entity Framework (and Providers)
+## Install the Entity Framework 7 SQL Server Compact provider
 To get EF7 in your project you need to install the package for the SQL Server Compact provider. 
 
 Run the following command in Package Manager Console. 
@@ -21,7 +21,7 @@ PM> Install-Package EntityFramework.SqlServerCompact –Pre
 ```
 
 ## Create Your Model
-Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too). Note that currently IDENTITY Ids are not supported.
+Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too). Also note that currently IDENTITY Ids are not supported.
 
 ```csharp
 using System;
