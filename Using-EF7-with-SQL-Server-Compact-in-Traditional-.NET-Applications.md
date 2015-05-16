@@ -6,6 +6,7 @@ You can find CI builds of the SQL Server Compact provider code base hosted on **
 
 Configure the NuGet Package Manager in Visual Studio 2015 to point to these two feeds. Or add a file called Nuget.config to your solution folder:
 
+```
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
        <packageSources>
@@ -13,6 +14,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to these two 
           <add key="NuGet" value="https://nuget.org/api/v2/" />
        </packageSources>
     </configuration>
+```
 
 ## You need Visual Studio 2015 RC or later
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
