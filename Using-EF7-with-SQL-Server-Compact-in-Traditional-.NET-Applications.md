@@ -4,7 +4,15 @@ You can find nightly builds of the EF7 code base hosted on **https://www.myget.o
 
 You can find CI builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/gallery/ef7-sqlce/** - CI builds mean that each Merge with passing tests will be published to the MyGet feed.
 
-Configure the NuGet Package Manager in Visual Studio 2015 to point to these two feeds.
+Configure the NuGet Package Manager in Visual Studio 2015 to point to these two feeds. Or add a file called Nuget.config to your solution folder:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+       <packageSources>
+          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2" />
+          <add key="NuGet" value="https://nuget.org/api/v2/" />
+       </packageSources>
+    </configuration>
 
 ## You need Visual Studio 2015 RC or later
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
