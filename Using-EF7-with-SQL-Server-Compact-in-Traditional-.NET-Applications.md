@@ -10,7 +10,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to these two 
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
 
 ## Install the Entity Framework 7 SQL Server Compact provider
-To get EF7 in your project you need to install the package for the SQL Server Compact provider. 
+To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
 
 Run the following command in Package Manager Console. 
 
