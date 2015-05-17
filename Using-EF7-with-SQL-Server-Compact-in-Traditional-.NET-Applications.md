@@ -1,4 +1,4 @@
-# Work for supporting this scenarion is currently on the way
+# Support for this scenarion is in progress
 
 ## Using EF7 with SQL Server Compact in Traditional .NET Applications
 
