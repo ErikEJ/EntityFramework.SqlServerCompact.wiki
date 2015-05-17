@@ -1,3 +1,5 @@
+# Work for supporting this scenarion is currently on the way
+
 ## Using EF7 with SQL Server Compact in Traditional .NET Applications
 
 You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but beware that the code base is rapidly changing.
