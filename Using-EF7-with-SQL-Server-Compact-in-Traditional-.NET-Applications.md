@@ -48,7 +48,7 @@ namespace Sample
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServerCe(@"Data Source=C:\data\Blogging.sdf");
+            optionsBuilder.UseSqlCe(@"Data Source=C:\data\Blogging.sdf");
         }
 
         protected override void OnModelCreating(ModelBuilder builder)
