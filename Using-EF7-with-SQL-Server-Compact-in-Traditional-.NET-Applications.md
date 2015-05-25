@@ -25,9 +25,12 @@ The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
 
-Run the following command in Package Manager Console. 
+Run the following commands in Package Manager Console. (They are all currently required due to a NuGet bug)
 
 ```
+PM> Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
+PM> Install-Package EntityFramework.Core -Pre
+PM> Install-Package EntityFramework.Relational -Pre
 PM> Install-Package EntityFramework.SqlServerCompact –Pre
 ```
 
