@@ -1,5 +1,3 @@
-# Support for this scenarion is in progress
-
 ## Using EF7 with SQL Server Compact in Traditional .NET Applications
 
 You can find nightly builds of the EF7 code base hosted on **https://www.myget.org/F/aspnetvnext/** but beware that the code base is rapidly changing.
@@ -28,10 +26,10 @@ To get the SQL Server Compact EF7 provider in your project you need to install t
 Run the following commands in Package Manager Console. (They are all currently required due to a NuGet bug)
 
 ```
-PM> Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
-PM> Install-Package EntityFramework.Core -Pre
-PM> Install-Package EntityFramework.Relational -Pre
-PM> Install-Package EntityFramework.SqlServerCompact –Pre
+Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
+Install-Package EntityFramework.Core -Pre
+Install-Package EntityFramework.Relational -Pre
+Install-Package EntityFramework.SqlServerCompact –Pre
 ```
 
 ## Create Your Model
@@ -117,6 +115,7 @@ namespace Sample
                 {
                     Console.WriteLine(blog.Url);
                 }
+                Console.ReadKey();
             }
         }
     }
