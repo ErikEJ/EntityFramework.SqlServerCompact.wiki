@@ -32,7 +32,7 @@ PM> Install-Package EntityFramework.SqlServerCompact –Pre
 ```
 
 ## Create Your Model
-Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too). Also note that currently IDENTITY Ids are not supported.
+Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too).
 
 ```csharp
 using System;
@@ -57,12 +57,14 @@ namespace Sample
                 .Collection(b => b.Posts)
                 .InverseReference(p => p.Blog)
                 .ForeignKey(p => p.BlogId);
+
+            builder.ForSqlCe().UseIdentity();
         }
     }
 
     public class Blog
     {
-        public Guid BlogId { get; set; }
+        public int BlogId { get; set; }
         public string Url { get; set; }
 
         public List<Post> Posts { get; set; }
@@ -70,11 +72,11 @@ namespace Sample
 
     public class Post
     {
-        public Guid PostId { get; set; }
+        public int PostId { get; set; }
         public string Title { get; set; }
         public string Content { get; set; }
 
-        public Guid BlogId { get; set; }
+        public int BlogId { get; set; }
         public Blog Blog { get; set; }
     }
 }
@@ -105,7 +107,7 @@ namespace Sample
         {
             using (var db = new BloggingContext())
             {
-                db.Blogs.Add(new Blog { BlogId = Guid.NewGuid(), Url = "http://erikej.blogspot.com" });
+                db.Blogs.Add(new Blog { Url = "http://erikej.blogspot.com" });
                 db.SaveChanges();
 
                 foreach (var blog in db.Blogs)
