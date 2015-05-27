@@ -4,7 +4,7 @@ You can find nightly builds of the EF7 code base hosted on **https://www.myget.o
 
 You can find CI builds of the SQL Server Compact provider code base hosted on **https://www.myget.org/F/ef7-sqlce/** - CI builds mean that each Merge with passing tests will be published to the MyGet feed.
 
-Configure the NuGet Package Manager in Visual Studio 2015 to point to these two feeds. Or add a file called Nuget.config to your solution folder:
+Configure the NuGet Package Manager in Visual Studio 2015 to point to the three feeds below. Or add a file called Nuget.config to your solution folder:
 
 ```
     <?xml version="1.0" encoding="utf-8"?>
@@ -12,7 +12,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to these two 
        <packageSources>
           <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2" />
           <add key="SqlCe" value="https://www.myget.org/F/ef7-sqlce/api/v2" />
-          <add key="NuGet" value="https://nuget.org/api/v2/" />
+          <add key="NuGet" value="https://api.nuget.org/v3/index.json" />
        </packageSources>
     </configuration>
 ```
@@ -23,13 +23,15 @@ The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
 
-Run the following commands in Package Manager Console. (They are all currently required due to a NuGet bug)
+Run the following commands in Package Manager Console. (They are all currently required due to a NuGet bug/issue)
 
 ```
 Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
 Install-Package EntityFramework.Core -Pre
 Install-Package EntityFramework.Relational -Pre
 Install-Package EntityFramework.SqlServerCompact –Pre
+Install-Package Microsoft.CodeAnalysis.CSharp -Pre
+Install-Package EntityFramework.Relational.Design -Pre
 ```
 
 ## Create Your Model
