@@ -29,9 +29,9 @@ Run the following commands in Package Manager Console. (They are all currently r
 Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
 Install-Package EntityFramework.Core -Pre
 Install-Package EntityFramework.Relational -Pre
-Install-Package EntityFramework.SqlServerCompact –Pre
 Install-Package Microsoft.CodeAnalysis.CSharp -Pre
 Install-Package EntityFramework.Relational.Design -Pre
+Install-Package EntityFramework.SqlCe –Pre
 ```
 
 ## Create Your Model
