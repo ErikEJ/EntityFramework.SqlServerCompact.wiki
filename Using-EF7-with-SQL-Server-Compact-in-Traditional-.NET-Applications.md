@@ -25,10 +25,10 @@ Run the following commands in Package Manager Console. (They are all currently r
 
 ```
 Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
-Install-Package EntityFramework.Core -Pre
-Install-Package EntityFramework.Relational -Pre
+Install-Package EntityFramework.Core -Pre -Version 7.0.0-beta5-13301
+Install-Package EntityFramework.Relational -Pre -Version 7.0.0-beta5-13301
 Install-Package Microsoft.CodeAnalysis.CSharp -Pre
-Install-Package EntityFramework.Relational.Design -Pre
+Install-Package EntityFramework.Relational.Design -Pre -Version 7.0.0-beta5-13301
 Install-Package EntityFramework.SqlCe –Pre
 ```
 
