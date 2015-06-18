@@ -18,17 +18,15 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
 ## You need Visual Studio 2015 RC or later
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
 
+## You need NuGet 3.0 RC2 or later
+Download and install from **https://nuget.codeplex.com/releases/view/615507**
+
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
 
-Run the following commands in Package Manager Console. (They are all currently required due to a NuGet bug/issue)
+Run the following command in Package Manager Console. 
 
 ```
-Install-Package Ix-Async -Pre -Source https://www.nuget.org/api/v2/
-Install-Package EntityFramework.Core -Pre -Version 7.0.0-beta6-13356
-Install-Package EntityFramework.Relational -Pre -Version 7.0.0-beta6-13356
-Install-Package Microsoft.CodeAnalysis.CSharp -Pre
-Install-Package EntityFramework.Relational.Design -Pre -Version 7.0.0-beta6-13356
 Install-Package EntityFramework.SqlCe –Pre
 ```
 
@@ -58,8 +56,6 @@ namespace Sample
                 .Collection(b => b.Posts)
                 .InverseReference(p => p.Blog)
                 .ForeignKey(p => p.BlogId);
-
-            builder.ForSqlCe().UseIdentity();
         }
     }
 
