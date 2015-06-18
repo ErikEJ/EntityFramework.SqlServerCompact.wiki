@@ -1,7 +1,7 @@
 ## Prerequisites
 In order to work with the code base, you'll first need to install the following.
 
-* **Visual Studio 2015** - Install the latest [RC of Visual Studio 2015](https://www.visualstudio.com/)
+* **Visual Studio 2015** - Install the latest [RC of Visual Studio 2015](https://www.visualstudio.com/) and then install [NuGet 3.0 RC2](https://nuget.codeplex.com/releases/view/615507)
 
 ## Clone the repository
 Using your favorite [git](http://git-scm.com/) client, clone the repository.
