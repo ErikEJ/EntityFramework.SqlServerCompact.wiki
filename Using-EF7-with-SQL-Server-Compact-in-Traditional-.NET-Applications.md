@@ -24,10 +24,15 @@ Download and install from **https://nuget.codeplex.com/releases/view/615507**
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
 
-Run the following command in Package Manager Console. 
+Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
 ```
 Install-Package EntityFramework.SqlCe –Pre
+```
+If you want to use SQL Server Compact 3.5 SP2, then use:
+
+```
+Install-Package EntityFramework.SqlCe.Legacy –Pre
 ```
 
 ## Create Your Model
