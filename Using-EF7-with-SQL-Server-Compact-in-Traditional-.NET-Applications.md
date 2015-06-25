@@ -29,7 +29,7 @@ Run the following command in Package Manager Console to install the SQL Server C
 ```
 Install-Package EntityFramework.SqlCe –Pre
 ```
-If you want to use SQL Server Compact 3.5 SP2, then use:
+If you want to use SQL Server Compact 3.5 SP2, then run:
 
 ```
 Install-Package EntityFramework.SqlCe.Legacy –Pre
