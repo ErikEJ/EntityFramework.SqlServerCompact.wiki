@@ -15,8 +15,8 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
     </configuration>
 ```
 
-## You need Visual Studio 2015 RC or later
-The EF7 NuGet packages use some new metadata that is only supported in NuGet 2.8.5 or higher. 
+## You need Visual Studio 2015
+The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 under consideration/investigation)
 
 ## You need NuGet 3.0 RC2 or later
 Download and install from **https://nuget.codeplex.com/releases/view/615507**
