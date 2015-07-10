@@ -96,6 +96,17 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 
 If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Apply-Migration``` command to apply the changes to the database.
 
+## Create a Model from an existing database
+If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. To do this, you must add a couple of NuGet packages to your project:
+
+```Install-Package EntityFramework.Commands -Pre
+```Install-Package EntityFramework7.SqlServerCompact40.Design -Pre
+
+You can now generate DbContext and POCO classes from your existing database:
+
+```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider EntityFramework7.SqlServerCompact40
+
+
 ## Use Your Model
 You can now use your model to perform data access.
 
