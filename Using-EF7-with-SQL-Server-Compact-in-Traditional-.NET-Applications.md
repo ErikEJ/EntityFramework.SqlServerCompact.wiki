@@ -100,12 +100,13 @@ If you make future changes to your model, you can use the ```Add-Migration``` co
 If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. To do this, you must add a couple of NuGet packages to your project:
 
 ```Install-Package EntityFramework.Commands -Pre
-```Install-Package EntityFramework7.SqlServerCompact40.Design -Pre
-
+Install-Package EntityFramework7.SqlServerCompact40.Design -Pre
+```
 You can now generate DbContext and POCO classes from your existing database:
 
-```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider EntityFramework7.SqlServerCompact40
-
+```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
+EntityFramework7.SqlServerCompact40
+```
 
 ## Use Your Model
 You can now use your model to perform data access.
