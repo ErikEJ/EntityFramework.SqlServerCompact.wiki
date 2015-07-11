@@ -1,6 +1,6 @@
-You can find nightly builds of the EF7 code base hosted on (MyGet)[https://www.myget.org/F/aspnetvnext/] but beware that the code base is rapidly changing.
+You can find nightly builds of the EF7 code base hosted on [MyGet](https://www.myget.org/F/aspnetvnext/) but beware that the code base is rapidly changing.
 
-You can find CI builds of the SQL Server Compact provider code base hosted on (MyGet)[https://www.myget.org/F/ef7-sqlce/] - CI builds mean that each Merge to the Master branch with passing tests will be published to the MyGet feed.
+You can find CI builds of the SQL Server Compact provider code base hosted on [MyGet](https://www.myget.org/F/ef7-sqlce/) - CI builds mean that each Merge to the Master branch with passing tests will be published to the MyGet feed.
 
 Configure the NuGet Package Manager in Visual Studio 2015 to point to the three feeds below. Or add a file called Nuget.config to your solution folder:
 
@@ -18,7 +18,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 under consideration/investigation)
 
 ## You need NuGet 3.0 RC2 or later (for VS 2015 RC)
-Download and install from (here)[https://nuget.codeplex.com/releases/view/615507]
+Download and install from [here](https://nuget.codeplex.com/releases/view/615507)
 
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
