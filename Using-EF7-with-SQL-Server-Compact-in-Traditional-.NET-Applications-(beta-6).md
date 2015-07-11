@@ -1,5 +1,5 @@
 ## You need Visual Studio 2015
-The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under investigation)
+The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under investigation). You can use the free Visual Studio 2015 Community
 
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
