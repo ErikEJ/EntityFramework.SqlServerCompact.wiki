@@ -9,7 +9,7 @@ Run the following command in Package Manager Console to install the SQL Server C
 ```
 Install-Package EntityFramework7.SqlServerCompact40 –Pre
 ```
-If you want to use SQL Server Compact 3.5 SP2, then run:
+If you want to use SQL Server Compact 3.5 SP2, make sure the 3.5 SP2 runtime MSI is installed, then run:
 
 ```
 Install-Package EntityFramework7.SqlServerCompact35 –Pre
