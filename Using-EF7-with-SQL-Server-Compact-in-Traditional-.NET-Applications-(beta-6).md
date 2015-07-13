@@ -16,7 +16,7 @@ Install-Package EntityFramework7.SqlServerCompact35 –Pre
 ```
 
 ## Create Your Model
-Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too).
+Define a context and classes that make up your model. Note the new **OnConfiguring** method that is used to specify the data store provider to use (and, optionally, other configuration too). You can also code generate a model from an existing database, see below.
 
 ```csharp
 using System;
