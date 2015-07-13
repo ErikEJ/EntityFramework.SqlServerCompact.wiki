@@ -15,7 +15,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
     </configuration>
 ```
 ## You need Visual Studio 2015 RC or later
-The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 under consideration/investigation)
+The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under consideration/investigation)
 
 ## You need NuGet 3.0 RC2 or later (for VS 2015 RC)
 Download and install from [here](https://nuget.codeplex.com/releases/view/615507)
@@ -88,26 +88,12 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre -Version 7.0.0-beta6-13586
+1. ```Install-Package EntityFramework.Commands -Pre -Version 7.0.0-beta6-13735
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Apply-Migration``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
 
 If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Apply-Migration``` command to apply the changes to the database.
-
-## Create a Model from an existing database
-If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. To do this, you must add a couple of NuGet packages to your project:
-
-```
-Install-Package EntityFramework.Commands -Pre
-Install-Package EntityFramework7.SqlServerCompact40.Design -Pre
-```
-You can now generate DbContext and POCO classes from your existing database:
-
-```
-Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
-EntityFramework7.SqlServerCompact40
-```
 
 ## Use Your Model
 You can now use your model to perform data access.
