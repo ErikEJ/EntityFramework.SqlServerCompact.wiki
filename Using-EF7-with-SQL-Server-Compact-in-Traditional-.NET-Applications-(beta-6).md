@@ -81,11 +81,10 @@ If you already have a database, your can use the Package Manager Console Reverse
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre 
-``` to make the migrations commands available in your project.
+1. ```Install-Package EntityFramework.Commands -Pre ``` to make the reverse engineer command available in your project.
 * ```Install-Package EntityFramework7.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
 * ```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
-EntityFramework7.SqlServerCompact40``` to now generate DbContext and POCO classes in your project from your existing database.
+EntityFramework7.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
 ## Use Your Model
 You can now use your model to perform data access.
