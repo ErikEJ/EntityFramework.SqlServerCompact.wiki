@@ -88,6 +88,8 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 * ```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
 EntityFramework7.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
+A reverse engineer component for SQL Server Compact 3.5 SP2 is also available
+
 ## Use Your Model
 You can now use your model to perform data access.
 
