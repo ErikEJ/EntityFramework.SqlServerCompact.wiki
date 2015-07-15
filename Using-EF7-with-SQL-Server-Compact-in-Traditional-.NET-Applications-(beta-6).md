@@ -71,7 +71,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre 
+1. ```Install-Package EntityFramework7.Commands -Pre 
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Apply-Migration``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
@@ -83,12 +83,12 @@ If you already have a database, your can use the Package Manager Console Reverse
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre ``` to make the reverse engineer command available in your project.
+1. ```Install-Package EntityFramework7.Commands -Pre ``` to make the reverse engineer command available in Package Manager Console.
 * ```Install-Package EntityFramework7.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
 * ```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
 EntityFramework7.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
-A reverse engineer component for SQL Server Compact 3.5 SP2 is also available
+A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFramework7.SqlServerCompact35.Design
 
 ## Use Your Model
 You can now use your model to perform data access.
