@@ -1,3 +1,5 @@
+## Info on this page valid from July 20, 2015
+
 ## You need Visual Studio 2015
 The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under investigation). You can use the free [Visual Studio 2015 Community](https://www.visualstudio.com/)
 
