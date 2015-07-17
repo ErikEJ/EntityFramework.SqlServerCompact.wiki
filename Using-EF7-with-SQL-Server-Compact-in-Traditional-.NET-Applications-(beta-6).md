@@ -7,7 +7,7 @@ Installing EF7 requires NuGet 2.8.5 (or higher). Make sure you restart Visual St
 
 **Visual Studio 2013** [Install the latest NuGet for VS2013](https://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca) 
 
-**Visual Studio 2010 and 2012** [Install the latest NuGet for VS2012 and 2010](https://visualstudiogallery.msdn.microsoft.com/27077b70-9dad-4c64-adcf-c7cf6bc9970c)
+**Visual Studio 2012** [Install the latest NuGet for VS2012](https://visualstudiogallery.msdn.microsoft.com/27077b70-9dad-4c64-adcf-c7cf6bc9970c)
 
 NuGet version numbers can be confusing, while the required release is branded 2.8.5 the product version of the extension is 2.8.60318.xxx.
 
