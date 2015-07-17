@@ -87,7 +87,9 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Apply-Migration``` command to apply the changes to the database.
 
 ## Create a Model from an existing database
-If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. To do this, you must add a couple of NuGet packages to your project:
+If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. This feature is only available in Visual Studio 2015.
+
+To do this, you must add a couple of NuGet packages to your project:
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
