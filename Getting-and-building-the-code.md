@@ -1,14 +1,14 @@
 ## Prerequisites
 In order to work with the code base, you'll first need to install the following.
 
-* **Visual Studio 2015** - Install the latest [RC of Visual Studio 2015](https://www.visualstudio.com/) and then install [NuGet 3.0 RC2](https://nuget.codeplex.com/releases/view/615507)
+* **Visual Studio 2015** - Install [Visual Studio 2015](https://www.visualstudio.com/) including the free Visual Studio Community 2015
 
 * **SQL Server Compact 3.5 SP2** - [Runtime x86/x64](https://www.microsoft.com/en-us/download/details.aspx?id=5783)
 
 ## Clone the repository
 Using your favorite [git](http://git-scm.com/) client, clone the repository.
 
-``` Batchfile
+``` Batch command
 git clone https://github.com/ErikEJ/EntityFramework.SqlServerCompact.git
 ```
 
