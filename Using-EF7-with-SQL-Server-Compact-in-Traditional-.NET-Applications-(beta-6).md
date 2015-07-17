@@ -12,7 +12,7 @@ Installing EF7 requires NuGet 2.8.5 (or higher). Make sure you restart Visual St
 NuGet version numbers can be confusing, while the required release is branded 2.8.5 the product version of the extension is 2.8.60318.xxx.
 
 ## Install the Entity Framework 7 SQL Server Compact provider
-To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET 4.5 or higher.
+To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET 4.5.1 or later.
 
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
