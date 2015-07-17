@@ -14,11 +14,8 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
        </packageSources>
     </configuration>
 ```
-## You need Visual Studio 2015 RC or later
-The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under consideration/investigation)
-
-## You need NuGet 3.0 RC2 or later (for VS 2015 RC)
-Download and install from [here](https://nuget.codeplex.com/releases/view/615507)
+## You need Visual Studio 2015
+The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under investigation)
 
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
