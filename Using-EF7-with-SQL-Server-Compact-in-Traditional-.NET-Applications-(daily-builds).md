@@ -23,12 +23,12 @@ To get the SQL Server Compact EF7 provider in your project you need to install t
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
 ```
-Install-Package EntityFramework7.SqlServerCompact40 –Pre
+Install-Package EntityFramework.SqlServerCompact40 –Pre
 ```
 If you want to use SQL Server Compact 3.5 SP2, then run:
 
 ```
-Install-Package EntityFramework7.SqlServerCompact35 –Pre
+Install-Package EntityFramework.SqlServerCompact35 –Pre
 ```
 
 ## Create Your Model
@@ -85,7 +85,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework7.Commands -Pre -Version 7.0.0-beta6-13764
+1. ```Install-Package EntityFramework.Commands -Pre -Version 7.0.0-beta6-13764
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Apply-Migration``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
