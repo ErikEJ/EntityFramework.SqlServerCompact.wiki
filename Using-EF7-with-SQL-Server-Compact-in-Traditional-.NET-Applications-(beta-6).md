@@ -7,7 +7,7 @@ Installing EF7 requires NuGet 2.8.6 (or higher). Make sure you restart Visual St
 
 **Visual Studio 2013** [Install the latest NuGet extension for VS2013](https://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca) 
 
-NuGet version numbers can be confusing, while the required release is branded 2.8.5 the product version of the extension is 2.8.60610.xxx
+NuGet version numbers can be confusing, while the required release is branded 2.8.6 the product version of the extension is 2.8.60610.xxx
 
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET 4.5 or later.
