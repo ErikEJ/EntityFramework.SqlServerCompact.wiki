@@ -1,5 +1,3 @@
-## Info on this page valid from July 27, 2015
-
 ## Ensure NuGet 2.8.6 or later is intalled
 Installing EF7 requires NuGet 2.8.6 (or higher). Make sure you restart Visual Studio after installing the update.
 
