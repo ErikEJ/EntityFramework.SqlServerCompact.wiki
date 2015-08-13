@@ -78,12 +78,12 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 1. ```Install-Package EntityFramework.Commands -Pre 
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
-* ```Apply-Migration``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
+* ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
 
 If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Apply-Migration``` command to apply the changes to the database.
 
 ## Create a Model from an existing database
-If you already have a database, your can use the Package Manager Console Reverse-Engineer command to create your model classes from an existing database. This feature is only available in Visual Studio 2015.
+If you already have a database, your can use the Package Manager Console Scaffold-DbContext command to create your model classes from an existing database. This feature is only available in Visual Studio 2015.
 
 To do this, you must add a couple of NuGet packages to your project:
 
@@ -91,7 +91,7 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 
 1. ```Install-Package EntityFramework.Commands -Pre ``` to make the reverse engineer command available in Package Manager Console.
 * ```Install-Package EntityFramework.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
-* ```Reverse-Engineer -ConnectionString "Data Source=C:\data\Blogging.sdf" -Provider 
+* ```Scaffold-DbContext -Connection "Data Source=C:\data\Blogging.sdf" -Provider 
 EntityFramework7.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
 A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFramework.SqlServerCompact35.Design
