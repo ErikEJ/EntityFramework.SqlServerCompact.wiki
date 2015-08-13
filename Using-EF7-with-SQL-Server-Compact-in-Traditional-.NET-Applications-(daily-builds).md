@@ -8,14 +8,16 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
        <packageSources>
-          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2" />
-          <add key="SqlCe" value="https://www.myget.org/F/ef7-sqlce/api/v2" />
-          <add key="NuGet" value="https://api.nuget.org/v3/index.json" />
+          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2/" />
+          <add key="xUnit.net" value="https://www.myget.org/F/xunit/api/v2/" />
+          <add key="Roslyn" value="https://www.myget.org/F/roslyn-nightly/" />
+          <add key="DotNet" value="https://www.myget.org/F/dotnet-corefx/" />
+          <add key="NuGet" value="https://www.nuget.org/api/v2/" />
        </packageSources>
     </configuration>
 ```
 ## You need Visual Studio 2015
-The EF7 NuGet packages use some new metadata that is only supported in NuGet 3.0 or higher. (Support for VS 2013 and 2012 under investigation)
+You can use the free Visual Studio 2015 Community Edition
 
 ## Install the Entity Framework 7 SQL Server Compact provider
 To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
@@ -88,9 +90,9 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 1. ```Install-Package EntityFramework.Commands -Pre -Version 7.0.0-beta7-13922
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
-* ```Apply-Migration``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
+* ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
 
-If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Apply-Migration``` command to apply the changes to the database.
+If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Update-Database``` command to apply the changes to the database.
 
 ## Use Your Model
 You can now use your model to perform data access.
