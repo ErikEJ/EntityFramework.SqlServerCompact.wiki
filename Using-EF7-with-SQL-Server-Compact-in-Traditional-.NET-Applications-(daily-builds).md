@@ -10,8 +10,6 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the three 
        <packageSources>
           <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2/" />
           <add key="xUnit.net" value="https://www.myget.org/F/xunit/api/v2/" />
-          <add key="Roslyn" value="https://www.myget.org/F/roslyn-nightly/" />
-          <add key="DotNet" value="https://www.myget.org/F/dotnet-corefx/" />
           <add key="NuGet" value="https://www.nuget.org/api/v2/" />
        </packageSources>
     </configuration>
