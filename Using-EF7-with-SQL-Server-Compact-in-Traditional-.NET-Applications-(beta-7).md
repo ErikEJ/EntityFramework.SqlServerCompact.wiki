@@ -92,7 +92,7 @@ In Package Manager Console (**Tools –> NuGet Package Manager –> Package Mana
 1. ```Install-Package EntityFramework.Commands -Pre ``` to make the reverse engineer command available in Package Manager Console.
 * ```Install-Package EntityFramework.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
 * ```Scaffold-DbContext -Connection "Data Source=C:\data\Chinook.sdf" -Provider 
-EntityFramework7.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
+EntityFramework.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
 A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFramework.SqlServerCompact35.Design
 
