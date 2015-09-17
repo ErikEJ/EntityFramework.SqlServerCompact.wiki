@@ -8,10 +8,9 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
        <packageSources>
-          <add key="SQLCE" value="https://www.myget.org/F/ef7-sqlce/api/v2/" />
-          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2/" />
-          <add key="xUnit.net" value="https://www.myget.org/F/xunit/api/v2/" />
-          <add key="NuGet" value="https://www.nuget.org/api/v2/" />
+          <add key="SQLCE" value="https://www.myget.org/F/feedname/api/v3/index.json" />
+          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v3/index.json" />
+          <add key="NuGet" value="https://www.nuget.org/api/v3/index.json" />
        </packageSources>
     </configuration>
 ```
