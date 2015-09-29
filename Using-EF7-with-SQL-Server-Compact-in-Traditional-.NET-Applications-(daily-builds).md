@@ -54,10 +54,9 @@ namespace Sample
         protected override void OnModelCreating(ModelBuilder builder)
         {
             builder.Entity<Blog>()
-                .Collection(b => b.Posts)
-                .InverseReference(p => p.Blog)
-                .ForeignKey(p => p.BlogId);
-        }
+                    .HasMany(b => b.Posts)
+                    .WithOne(p => p.Blog)
+                    .ForeignKey(p => p.BlogId);        }
     }
 
     public class Blog
