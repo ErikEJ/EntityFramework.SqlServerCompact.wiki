@@ -56,7 +56,7 @@ namespace Sample
             builder.Entity<Blog>()
                     .HasMany(b => b.Posts)
                     .WithOne(p => p.Blog)
-                    .ForeignKey(p => p.BlogId);        }
+                    .HasForeignKey(p => p.BlogId);        }
     }
 
     public class Blog
