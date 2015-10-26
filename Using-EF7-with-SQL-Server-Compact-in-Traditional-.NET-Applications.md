@@ -45,7 +45,7 @@ namespace Sample
         {
             builder.Entity<Blog>()
                 .HasMany(b => b.Posts)
-                .InverseReference(p => p.Blog)
+                .WithOne(p => p.Blog)
                 .HasForeignKey(p => p.BlogId);
         }
     }
