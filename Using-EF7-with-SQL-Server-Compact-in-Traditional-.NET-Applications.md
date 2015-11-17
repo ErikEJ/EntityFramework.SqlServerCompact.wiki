@@ -1,7 +1,7 @@
 ## Ensure NuGet 3.1 or later is intalled
 Installing EF7 requires NuGet 3.1 (or higher). Make sure you restart Visual Studio after installing the update.
 
-**Visual Studio 2015** - [Install the latest NuGet extension for VS2015]
+**Visual Studio 2015** [Install the latest NuGet extension for VS2015]
 (https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
 
 **Visual Studio 2013** [Install the latest NuGet extension for VS2013](https://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca) 
