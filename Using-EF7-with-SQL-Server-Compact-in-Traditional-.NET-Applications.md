@@ -7,7 +7,7 @@ Installing EF7 requires an up-to-date version of NuGet Package Manager. You can 
 **Visual Studio 2013** [Install the latest NuGet extension for VS2013](https://visualstudiogallery.msdn.microsoft.com/4ec1526c-4a8c-4a84-b702-b21a8f5293ca) 
 
 ## Install the Entity Framework 7 RC1 SQL Server Compact provider
-To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET 4.5.1 or later.
+To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET Framework 4.5.1 or later.
 
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
