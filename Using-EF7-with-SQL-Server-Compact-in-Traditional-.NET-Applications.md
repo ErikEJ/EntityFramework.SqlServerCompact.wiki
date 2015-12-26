@@ -40,9 +40,9 @@ namespace Sample
             optionsBuilder.UseSqlCe(@"Data Source=C:\data\Blogging.sdf");
         }
 
-        protected override void OnModelCreating(ModelBuilder builder)
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            builder.Entity<Blog>()
+            modelBuilder.Entity<Blog>()
                 .HasMany(b => b.Posts)
                 .WithOne(p => p.Blog)
                 .HasForeignKey(p => p.BlogId);
