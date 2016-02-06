@@ -24,13 +24,13 @@ The SQL Server Compact database engine does not support a number of schema opera
 +=========================+============+
 | **AddColumn**           | |yes|      |
 +-------------------------+------------+
-| AddForeignKey           | |yes|      |
+| **AddForeignKey**       | |yes|      |
 +-------------------------+------------+
-| AddPrimaryKey           | |yes|      |
+| **AddPrimaryKey**       | |yes|      |
 +-------------------------+------------+
-| AddUniqueConstraint     | |yes|      |
+| **AddUniqueConstraint** | |yes|      |
 +-------------------------+------------+
-| AlterColumn             | |yes|      |
+| **AlterColumn**         | |yes|      |
 +-------------------------+------------+
 | AlterSequence           | |no|       |
 +-------------------------+------------+
@@ -42,13 +42,13 @@ The SQL Server Compact database engine does not support a number of schema opera
 +-------------------------+------------+
 | **CreateTable**         | |yes|      |
 +-------------------------+------------+
-| DropColumn              | |yes|      |
+| **DropColumn**          | |yes|      |
 +-------------------------+------------+
-| DropForiegnKey          | |yes|      |
+| **DropForeignKey**      | |yes|      |
 +-------------------------+------------+
 | **DropIndex**           | |yes|      |
 +-------------------------+------------+
-| DropPrimaryKey          | |yes|      |
+| **DropPrimaryKey**      | |yes|      |
 +-------------------------+------------+
 | DropSchema              | |no|       |
 +-------------------------+------------+
@@ -56,7 +56,7 @@ The SQL Server Compact database engine does not support a number of schema opera
 +-------------------------+------------+
 | **DropTable**           | |yes|      |
 +-------------------------+------------+
-| DropUniqueConstraint    | |yes|      |
+| **DropUniqueConstraint**| |yes|      |
 +-------------------------+------------+
 | RenameColumn            | |no|       |
 +-------------------------+------------+
