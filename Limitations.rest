@@ -72,5 +72,3 @@ The SQL Server Compact database engine does not support a number of schema opera
 .. tip::
   You can workaround some of these limitations by manually writing code in your migrations to perform a table rebuild. A table rebuild involves renaming the existing table, creating a new table, copying data to the new table, and dropping the old table. You will need to use the ``Sql(string)`` method to perform some of these steps.
 
-
-
