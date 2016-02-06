@@ -1,3 +1,9 @@
+# SQL Server Compact
+Microsoft SQL Server Compact (SQL CE) is a compact relational database produced by Microsoft for applications that run on desktops. The latest release is SQL Server Compact 4.0 SP1 supporting .NET Framework 4.0 and later. It includes both 32-bit and 64-bit native support. SQL CE targets occasionally connected applications and applications with an embedded database. It is free to download and redistribute. The [MSDN documentation is available here](https://msdn.microsoft.com/library/ms172448.aspx)
+
+You can use Visual Studio (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogpsot.dk) and a [number of open source tools and libraries](https://www.codeplex.com/site/users/view/ErikEJ) to help you make the most of SQL Server Compact.
+
+
 ## Latest version of NuGet Package Manager and PowerShell
 Installing EF7 requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
 
