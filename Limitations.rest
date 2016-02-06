@@ -1,8 +1,10 @@
-## SQL Server Compact Limitations
+SQL Server Compact Limitations
+==============================
 
 When using the SQL Server Compact provider, there are a number of limitations you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core.
 
-### Modeling Limitations
+Modeling Limitations
+--------------------
 
 The common relational library (shared by Entity Framework relational database providers) defines APIs for modelling concepts that are common to most relational database engines. A number of these concepts are not supported by the SQL Server Compact provider.
 
@@ -10,26 +12,9 @@ The common relational library (shared by Entity Framework relational database pr
 * Sequences
 
 Migrations Limitations
-
-The SQL Server Compact database engine does not support a number of schema operations that are supported by the majority of other relational databases. If you attempt to apply one of the unsupported operations to a SQL Server Compact database then a NotSupportedException will be thrown.
-
-SQLite Limitations
-==================
-
-When using the SQLite provider, there are a number of limitations you should be aware of. Most of these are a result of limitations in the underlying SQLite database engine and are not specific to EF.
-
-Modeling Limitations
---------------------
-
-The common relational library (shared by Entity Framework relational database providers) defines APIs for modelling concepts that are common to most relational database engines. A number of these concepts are not supported by the SQLite provider.
-
-* Schemas
-* Sequences
-
-Migrations Limitations
 ----------------------
 
-The SQLite database engine does not support a number of schema operations that are supported by the majority of other relational databases. If you attempt to apply one of the unsupported operations to a SQLite database then a ``NotSupportedException`` will be thrown.
+The SQL Server Compact database engine does not support a number of schema operations that are supported by the majority of other relational databases. If you attempt to apply one of the unsupported operations to a SQL Server Compact database then a ``NotSupportedException`` will be thrown.
 
 .. |yes| unicode:: U+2714
 .. |no| unicode:: U+2717
@@ -39,13 +24,13 @@ The SQLite database engine does not support a number of schema operations that a
 +=========================+============+
 | **AddColumn**           | |yes|      |
 +-------------------------+------------+
-| AddForeignKey           | |no|       |
+| AddForeignKey           | |yes|       |
 +-------------------------+------------+
-| AddPrimaryKey           | |no|       |
+| AddPrimaryKey           | |yes|       |
 +-------------------------+------------+
-| AddUniqueConstraint     | |no|       |
+| AddUniqueConstraint     | |yes|       |
 +-------------------------+------------+
-| AlterColumn             | |no|       |
+| AlterColumn             | |yes|       |
 +-------------------------+------------+
 | AlterSequence           | |no|       |
 +-------------------------+------------+
@@ -57,13 +42,13 @@ The SQLite database engine does not support a number of schema operations that a
 +-------------------------+------------+
 | **CreateTable**         | |yes|      |
 +-------------------------+------------+
-| DropColumn              | |no|       |
+| DropColumn              | |yes|       |
 +-------------------------+------------+
-| DropForiegnKey          | |no|       |
+| DropForiegnKey          | |yes|       |
 +-------------------------+------------+
 | **DropIndex**           | |yes|      |
 +-------------------------+------------+
-| DropPrimaryKey          | |no|       |
+| DropPrimaryKey          | |yes|       |
 +-------------------------+------------+
 | DropSchema              | |no|       |
 +-------------------------+------------+
@@ -71,7 +56,7 @@ The SQLite database engine does not support a number of schema operations that a
 +-------------------------+------------+
 | **DropTable**           | |yes|      |
 +-------------------------+------------+
-| DropUniqueConstraint    | |no|       |
+| DropUniqueConstraint    | |yes|       |
 +-------------------------+------------+
 | RenameColumn            | |no|       |
 +-------------------------+------------+
@@ -86,10 +71,6 @@ The SQLite database engine does not support a number of schema operations that a
 
 .. tip::
   You can workaround some of these limitations by manually writing code in your migrations to perform a table rebuild. A table rebuild involves renaming the existing table, creating a new table, copying data to the new table, and dropping the old table. You will need to use the ``Sql(string)`` method to perform some of these steps.
-
-  See `Making Other Kinds Of Table Schema Changes <http://sqlite.org/lang_altertable.html#otheralter>`_ in the SQLite documentation for more details.
-
-  In the future, EF may support some of these operations by using the table rebuild approach under the covers. You can `track this feature on our GitHub project <https://github.com/aspnet/EntityFramework/issues/329>`_.
 
 
 
