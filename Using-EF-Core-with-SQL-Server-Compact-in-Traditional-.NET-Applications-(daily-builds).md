@@ -85,7 +85,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFrameworkCore.Commands -Pre -Version 1.0.0-rc2-20410
+1. ```Install-Package EntityFrameworkCore.Commands -Pre -Version 1.0.0-rc2-20456
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
