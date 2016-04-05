@@ -1,4 +1,4 @@
-You can find nightly builds of the EF7 code base hosted on [MyGet](https://www.myget.org/gallery/aspnetvnext/) but beware that the code base is rapidly changing.
+You can find nightly builds of the Entity Framework Core code base hosted on [MyGet](https://www.myget.org/gallery/aspnetvnext/) but beware that the code base is rapidly changing.
 
 You can find CI builds of the SQL Server Compact provider code base hosted on [MyGet](https://www.myget.org/gallery/ef7-sqlce/) - CI builds mean that each Merge to the Master branch with passing tests will be published to the MyGet feed.
 
@@ -15,20 +15,20 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
     </configuration>
 ```
 ## You need Visual Studio 2015
-You can use the free Visual Studio 2015 Community Edition
+You can use the free Visual Studio 2015 Community Edition - make sure to update to the latest NuGet tooling - version 3.4 or later
 
-## Install the Entity Framework 7 SQL Server Compact provider
-To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. 
+## Install the Entity Framework Core SQL Server Compact provider
+To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider. 
 
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
 ```
-Install-Package EntityFramework.SqlServerCompact40 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact40 –Pre
 ```
 If you want to use SQL Server Compact 3.5 SP2, then run:
 
 ```
-Install-Package EntityFramework.SqlServerCompact35 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact35 –Pre
 ```
 
 ## Create Your Model
@@ -37,7 +37,7 @@ Define a context and classes that make up your model. Note the new **OnConfiguri
 ```csharp
 using System;
 using System.Collections.Generic;
-using Microsoft.Data.Entity;
+using Microsoft.EntityFrameworkCore;
 
 namespace Sample
 {
@@ -46,14 +46,14 @@ namespace Sample
         public DbSet<Blog> Blogs { get; set; }
         public DbSet<Post> Posts { get; set; }
 
-        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        protected override void OnConfiguring(DbContextOptionsBuilder dbContextOptionsBuilder)
         {
-            optionsBuilder.UseSqlCe(@"Data Source=C:\data\Blogging.sdf");
+            dbContextOptionsBuilder.UseSqlCe(@"Data Source=C:\data\Blogging.sdf");
         }
 
-        protected override void OnModelCreating(ModelBuilder builder)
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            builder.Entity<Blog>()
+            modelBuilder.Entity<Blog>()
                     .HasMany(b => b.Posts)
                     .WithOne(p => p.Blog)
                     .HasForeignKey(p => p.BlogId);        
@@ -85,7 +85,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre -Version 7.0.0-beta8-15840
+1. ```Install-Package EntityFrameworkCore.Commands -Pre -Version 1.0.0-rc2-20410
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
