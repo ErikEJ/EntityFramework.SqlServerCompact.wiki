@@ -9,13 +9,18 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
     <configuration>
        <packageSources>
           <add key="SQLCE" value="https://www.myget.org/F/ef7-sqlce/api/v3/index.json" />
-          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v3/index.json" />
+          <add key="AspNetVNext" value="https://www.myget.org/F/aspnetrelease/api/v3/index.json" />
           <add key="NuGet" value="https://www.nuget.org/api/v3/index.json" />
        </packageSources>
     </configuration>
 ```
 ## You need Visual Studio 2015
-You can use the free Visual Studio 2015 Community Edition - make sure to update to the latest NuGet tooling - version 3.4 or later
+You can use the free Visual Studio 2015 Community Edition.
+
+Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
+
+[Install the latest NuGet extension for VS2015]
+(https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
 
 ## Install the Entity Framework Core SQL Server Compact provider
 To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider. 
@@ -85,7 +90,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFrameworkCore.Commands -Pre -Version 1.0.0-rc2-20456
+1. ```Install-Package EntityFrameworkCore.Commands -Pre -Version 1.0.0-rc2-20581
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
