@@ -58,9 +58,9 @@ The SQL Server Compact database engine does not support a few schema operations 
 +-------------------------+------------+
 | **DropUniqueConstraint**| |yes|      |
 +-------------------------+------------+
-| **RenameColumn**        | |no|       |
+| *RenameColumn*          | |no|       |
 +-------------------------+------------+
-| **RenameIndex**         | |no|       |
+| *RenameIndex*           | |no|       |
 +-------------------------+------------+
 | RenameSequence          | |no|       |
 +-------------------------+------------+
