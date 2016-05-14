@@ -97,12 +97,12 @@ To do this, you must add a couple of NuGet packages to your project:
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre ``` to make the reverse engineer command available in Package Manager Console.
-* ```Install-Package EntityFramework.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
+1. ```Install-Package EntityFrameworkCore.Commands -Pre ``` to make the reverse engineer command available in Package Manager Console. (If not already installed in the section above)
+* ```Install-Package EntityFrameworkCore.SqlServerCompact40.Design -Pre``` to install the SQL Server Compact reverse engineer component.
 * ```Scaffold-DbContext -Connection "Data Source=C:\data\Chinook.sdf" -Provider 
-EntityFramework.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
+EntityFrameworkCore.SqlServerCompact40``` to generate DbContext and POCO classes in your project from your existing database.
 
-A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFramework.SqlServerCompact35.Design
+A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFrameworkCore.SqlServerCompact35.Design
 
 ## Use Your Model
 You can now use your model to perform data access.
