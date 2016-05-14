@@ -15,18 +15,18 @@ Installing EF Core requires an up-to-date version of NuGet Package Manager. You 
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
-## Install the Entity Framework 7 RC1 SQL Server Compact provider
-To get the SQL Server Compact EF7 provider in your project you need to install the package for the SQL Server Compact provider. Your project must target .NET Framework 4.5.1 or later.
+## Install the Entity Framework Core RC2 SQL Server Compact provider
+To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider from NuGet.org. Your project must target .NET Framework 4.5.1 or later.
 
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
 ```
-Install-Package EntityFramework.SqlServerCompact40 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact40 –Pre
 ```
 If you want to use SQL Server Compact 3.5 SP2, make sure the [SQL Server Compact 3.5 SP2 runtime](https://www.microsoft.com/en-us/download/details.aspx?id=5783) is installed, then run:
 
 ```
-Install-Package EntityFramework.SqlServerCompact35 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact35 –Pre
 ```
 
 ## Create Your Model
@@ -35,7 +35,7 @@ Define a context and classes that make up your model. Note the new **OnConfiguri
 ```csharp
 using System;
 using System.Collections.Generic;
-using Microsoft.Data.Entity;
+using Microsoft.EntityFrameworkCore;
 
 namespace Sample
 {
@@ -83,7 +83,7 @@ Now that you have a model, you can use migrations to create a database for you.
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-1. ```Install-Package EntityFramework.Commands -Pre 
+1. ```Install-Package EntityFrameworkCore.Commands -Pre 
 ``` to make the migrations commands available in your project.
 * ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
 * ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
