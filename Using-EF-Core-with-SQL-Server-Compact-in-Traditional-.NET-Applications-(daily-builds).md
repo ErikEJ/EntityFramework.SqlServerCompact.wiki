@@ -14,7 +14,7 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
        </packageSources>
     </configuration>
 ```
-## You need Visual Studio 2015 and PowerTools 5.0
+## You need Visual Studio 2015 and PowerShell 5.0
 You can use the free Visual Studio 2015 Community Edition.
 
 Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
