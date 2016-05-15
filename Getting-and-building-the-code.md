@@ -9,7 +9,7 @@ In order to work with the code base, you'll first need to install the following.
 Using your favorite [git](http://git-scm.com/) client, clone the repository.
 
 ``` Batchcommand
-git clone https://github.com/ErikEJ/EntityFramework7.SqlServerCompact.git
+git clone https://github.com/ErikEJ/EntityFramework.SqlServerCompact.git
 ```
 
 ## Build in Visual Studio
