@@ -14,13 +14,15 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
        </packageSources>
     </configuration>
 ```
-## You need Visual Studio 2015
+## You need Visual Studio 2015 and PowerTools 5.0
 You can use the free Visual Studio 2015 Community Edition.
 
 Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
 
 [Install the latest NuGet extension for VS2015]
 (https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
+
+[Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
 ## Install the Entity Framework Core SQL Server Compact provider
 To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider. 
