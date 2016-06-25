@@ -1,7 +1,7 @@
 # SQL Server Compact
 Microsoft SQL Server Compact (SQL CE) is a compact relational database produced by Microsoft for applications that run on desktops. The latest release is SQL Server Compact 4.0 SP1 supporting .NET Framework 4.0 and later. It includes both 32-bit and 64-bit native support. SQL CE targets occasionally connected applications and applications with an embedded database. It is free to download and redistribute. The [MSDN documentation is available here](https://msdn.microsoft.com/library/ms172448.aspx)
 
-You can use Visual Studio (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogpsot.dk) and a [number of open source tools and libraries](https://www.codeplex.com/site/users/view/ErikEJ) to help you make the most of SQL Server Compact.
+You can use Visual Studio 2015 (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogpsot.dk) and a [number of open source tools and libraries](https://www.codeplex.com/site/users/view/ErikEJ) to help you make the most of SQL Server Compact.
 
 When using the SQL Server Compact EF Core provider, there are [a number of limitations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core.
 
@@ -13,18 +13,18 @@ Installing EF Core requires an up-to-date version of NuGet Package Manager. You 
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
-## Install the Entity Framework Core RC2 SQL Server Compact provider
+## Install the Entity Framework Core SQL Server Compact provider
 To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider from NuGet.org. Your project must target .NET Framework 4.5.1 or later.
 
 Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. 
 
 ```
-Install-Package EntityFrameworkCore.SqlServerCompact40 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact40
 ```
 If you want to use SQL Server Compact 3.5 SP2, make sure the [SQL Server Compact 3.5 SP2 runtime](https://www.microsoft.com/en-us/download/details.aspx?id=5783) is installed, then run:
 
 ```
-Install-Package EntityFrameworkCore.SqlServerCompact35 –Pre
+Install-Package EntityFrameworkCore.SqlServerCompact35
 ```
 
 ## Create Your Model
