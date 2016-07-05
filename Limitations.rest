@@ -72,3 +72,12 @@ The SQL Server Compact database engine does not support a few schema operations 
 .. tip::
   You can workaround some of these limitations by manually writing code in your migrations to perform a table rebuild. A table rebuild involves renaming the existing table, creating a new table, copying data to the new table, and dropping the old table. You will need to use the ``Sql(string)`` method to perform some of these steps.
 
+IsUnique Limitations
+----------------------
+Uniqueness on a nullable column with the SQL Server Compact provider means: 
+A single row with the value NULL, and unique non-null values.
+
+(Unlike the SQL Server, SQLite and progress provider, where unique means multiple rows with NULL values and unique non-null values)
+
+This also means that uniqueness is not enforced for nullable foreign key columns
+
