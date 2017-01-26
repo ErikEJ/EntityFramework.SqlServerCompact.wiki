@@ -27,7 +27,7 @@ Installing EF Core requires an up-to-date version of NuGet Package Manager. You 
 ## Install the Entity Framework Core SQL Server Compact provider
 To get the SQL Server Compact EF Core provider in your project you need to install the package for the SQL Server Compact provider. 
 
-Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. Set the package source to: AspNetxVNext!
+Run the following command in Package Manager Console to install the SQL Server Compact 4.0 provider. Set the package source to: SQLCE
 
 ```
 Install-Package EntityFrameworkCore.SqlServerCompact40 –Pre
