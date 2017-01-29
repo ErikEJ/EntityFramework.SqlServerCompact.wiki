@@ -1,4 +1,4 @@
-You can find nightly builds of the Entity Framework Core code base hosted on [MyGet](https://www.myget.org/gallery/aspnetvnext/) but beware that the code base is rapidly changing.
+You can find nightly builds of the Entity Framework Core code base hosted on [MyGet](https://dotnet.myget.org/gallery/aspnetcore-dev) but beware that the code base is rapidly changing.
 
 You can find CI builds of the SQL Server Compact provider code base hosted on [MyGet](https://www.myget.org/gallery/ef7-sqlce/) - CI builds mean that each Merge to the Master branch with passing tests will be published to the MyGet feed.
 
