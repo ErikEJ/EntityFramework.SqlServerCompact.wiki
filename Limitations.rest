@@ -60,7 +60,7 @@ The SQL Server Compact database engine does not support a few schema operations 
 +-------------------------+------------+
 | *RenameColumn*          | |no|       |
 +-------------------------+------------+
-| *RenameIndex*           | |no|       |
+| RenameIndex             | |yes|      |
 +-------------------------+------------+
 | RenameSequence          | |no|       |
 +-------------------------+------------+
