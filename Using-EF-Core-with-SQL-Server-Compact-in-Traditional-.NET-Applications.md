@@ -1,7 +1,7 @@
 # SQL Server Compact
 Microsoft SQL Server Compact (SQL CE) is a compact relational database produced by Microsoft for applications that run on desktops. The latest release is SQL Server Compact 4.0 SP1 supporting .NET Framework 4.0 and later. It includes both 32-bit and 64-bit native support. SQL CE targets occasionally connected applications and applications with an embedded database. It is free to download and redistribute. The [MSDN documentation is available here](https://msdn.microsoft.com/library/ms172448.aspx)
 
-You can use Visual Studio 2015 (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://visualstudiogallery.msdn.microsoft.com/0e313dfd-be80-4afb-b5e9-6e74d369f7a1) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogpsot.dk) and a [number of open source tools and libraries](https://www.codeplex.com/site/users/view/ErikEJ) to help you make the most of SQL Server Compact.
+You can use Visual Studio 2015 (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
 
 When using the SQL Server Compact EF Core provider, there are [a number of limitations for migrations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core. 
 
