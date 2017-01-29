@@ -14,7 +14,7 @@ The common relational library (shared by Entity Framework relational database pr
 Migrations Limitations
 ----------------------
 
-The SQL Server Compact database engine does not support a few schema operations that are supported by the majority of other relational databases. If you attempt to apply one of the unsupported operations to a SQL Server Compact database then a ``NotSupportedException`` will be thrown.
+The SQL Server Compact database engine does not support a few schema operations that are supported by the majority of other relational databases. As you can see, the **only** relevant affected migration operation is *RenameColumn*. If you attempt to apply one of the unsupported operations to a SQL Server Compact database then a ``NotSupportedException`` will be thrown.
 
 .. |yes| unicode:: U+2714
 .. |no| unicode:: U+2717
