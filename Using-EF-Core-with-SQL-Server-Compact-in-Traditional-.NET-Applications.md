@@ -7,13 +7,10 @@ When using the SQL Server Compact EF Core provider, there are [a number of limit
 
 The SQL Server Compact engine only supports a subset of the data types available on SQL Server, 18 in all, and this limits your possibility of mapping some .NET types directly to SQL Server Compact data types. You can get an overview of the supported data types in the SQL Server Compact Toolbox UI (download link above).
 
-
-
 ## Latest version of NuGet Package Manager and PowerShell
 Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
 
-**Visual Studio 2015:** [Install the latest NuGet extension for VS2015]
-(https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
+**Visual Studio 2015:** [Install the latest NuGet extension for VS2015](https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
