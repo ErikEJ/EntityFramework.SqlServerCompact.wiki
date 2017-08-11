@@ -83,7 +83,7 @@ Now that you have a model, you can use migrations to create a database for you.
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
 ```
-Install-Package Microsoft.EntityFrameworkCore.Tools -Pre 
+Install-Package Microsoft.EntityFrameworkCore.Tools
 ``` 
 to make the migrations commands available in your project.
 ```
@@ -104,10 +104,14 @@ To do this, you must add a couple of NuGet packages to your project:
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-```Install-Package Microsoft.EntityFrameworkCore.Tools  ```
+```
+Install-Package Microsoft.EntityFrameworkCore.Tools  
+```
 to make the reverse engineer command available in Package Manager Console. (If not already installed in the section above)
 
-```Scaffold-DbContext -Connection "Data Source=C:\data\Chinook.sdf" -Provider EntityFrameworkCore.SqlServerCompact40```
+```
+Scaffold-DbContext -Connection "Data Source=C:\data\Chinook.sdf" -Provider EntityFrameworkCore.SqlServerCompact40
+```
 to generate DbContext and POCO classes in your project from your existing database.
 
 ## Use Your Model
