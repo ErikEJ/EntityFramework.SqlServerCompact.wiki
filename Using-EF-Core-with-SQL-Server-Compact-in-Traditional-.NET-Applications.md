@@ -1,7 +1,7 @@
 # SQL Server Compact
 Microsoft SQL Server Compact (SQL CE) is a compact relational database produced by Microsoft for applications that run on desktops. The latest release is SQL Server Compact 4.0 SP1 supporting .NET Framework 4.0 and later. It includes both 32-bit and 64-bit native support. SQL CE targets occasionally connected applications and applications with an embedded database. It is free to download and redistribute. The [MSDN documentation is available here](https://msdn.microsoft.com/library/ms172448.aspx)
 
-You can use Visual Studio 2015 (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
+You can use Visual Studio 2017 version 15.3 or newer (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
 
 When using the SQL Server Compact EF Core provider, there are [a number of limitations for migrations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core. 
 
@@ -10,7 +10,7 @@ The SQL Server Compact engine only supports a subset of the data types available
 ## Latest version of NuGet Package Manager and PowerShell
 Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
 
-**Visual Studio 2015:** [Install the latest NuGet extension for VS2015](https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
+**Visual Studio 2017 Update 3 (15.3)** 
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
@@ -104,15 +104,11 @@ To do this, you must add a couple of NuGet packages to your project:
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-```Install-Package Microsoft.EntityFrameworkCore.Tools -Pre ```
+```Install-Package Microsoft.EntityFrameworkCore.Tools  ```
 to make the reverse engineer command available in Package Manager Console. (If not already installed in the section above)
 
-```Install-Package EntityFrameworkCore.SqlServerCompact40.Design```
-to install the SQL Server Compact reverse engineer component.
 ```Scaffold-DbContext -Connection "Data Source=C:\data\Chinook.sdf" -Provider EntityFrameworkCore.SqlServerCompact40```
 to generate DbContext and POCO classes in your project from your existing database.
-
-A reverse engineer component for SQL Server Compact 3.5 SP2 is also available: EntityFrameworkCore.SqlServerCompact35.Design
 
 ## Use Your Model
 You can now use your model to perform data access.
