@@ -3,7 +3,7 @@ Microsoft SQL Server Compact (SQL CE) is a compact relational database produced 
 
 You can use Visual Studio 2017 version 15.3 or newer (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
 
-When using the SQL Server Compact EF Core provider, there are [a number of limitations for migrations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core. 
+When using the SQL Server Compact EF Core provider, there are [a few limitations for migrations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core. 
 
 The SQL Server Compact engine only supports a subset of the data types available on SQL Server, 18 in all, and this limits your possibility of mapping some .NET types directly to SQL Server Compact data types. You can get an overview of the supported data types in the SQL Server Compact Toolbox UI (download link above).
 
