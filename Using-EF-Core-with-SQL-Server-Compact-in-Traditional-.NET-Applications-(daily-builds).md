@@ -14,12 +14,8 @@ Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds 
        </packageSources>
     </configuration>
 ```
-## You need Visual Studio 2015 and PowerShell 5.0
-You can use the free Visual Studio 2015 Community Edition.
-
-Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
-
-[Install the latest NuGet extension for VS2015](https://visualstudiogallery.msdn.microsoft.com/5d345edc-2e2d-4a9c-b73b-d53956dc458d)
+## You need Visual Studio 2017 version 15.3 and PowerShell 5.0
+You can use the free Visual Studio 2017 Community Edition.
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
@@ -93,13 +89,18 @@ Make sure to select the AspNetVNext source in Package Manager Console!
 
 In Package Manager Console (**Tools –> NuGet Package Manager –> Package Manager Console**):
 
-0. ```Install-Package Microsoft.EntityFrameworkCore.Design -Pre
-``` to get the latest migrations components.
-
-1. ```Install-Package Microsoft.EntityFrameworkCore.Tools -Pre
-``` to make the migrations commands available in your project.
-* ```Add-Migration MyFirstMigration``` to scaffold a migration to create the initial set of tables for your model.
-* ```Update-Database``` to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
+```
+Install-Package Microsoft.EntityFrameworkCore.Tools -Pre
+``` 
+to make the migrations commands available in your project.
+```
+Add-Migration MyFirstMigration
+``` 
+to scaffold a migration to create the initial set of tables for your model.
+```
+Update-Database
+``` 
+to apply the new migration to the database. Because your database doesn't exist yet, it will be created for you before the migration is applied.
 
 If you make future changes to your model, you can use the ```Add-Migration``` command to scaffold a new migration to apply the corresponding changes to the database. Once you have checked the scaffolded code (and made any required changes), you can use the ```Update-Database``` command to apply the changes to the database.
 
