@@ -2,7 +2,7 @@ You can find nightly builds of the Entity Framework Core code base hosted on [My
 
 You can find CI builds of the SQL Server Compact provider code base hosted on [MyGet](https://www.myget.org/gallery/ef7-sqlce/) - CI builds mean that each Merge to the Master branch with passing tests will be published to the MyGet feed.
 
-Configure the NuGet Package Manager in Visual Studio 2015 to point to the feeds below. Or add a file called Nuget.config to your solution folder:
+Configure the NuGet Package Manager in Visual Studio to point to the feeds below. Or add a file called Nuget.config to your solution folder:
 
 ```
     <?xml version="1.0" encoding="utf-8"?>
