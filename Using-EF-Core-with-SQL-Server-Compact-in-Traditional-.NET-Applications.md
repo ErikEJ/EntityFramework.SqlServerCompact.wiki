@@ -1,16 +1,16 @@
 # SQL Server Compact
 Microsoft SQL Server Compact (SQL CE) is a compact relational database produced by Microsoft for applications that run on desktops. The latest release is SQL Server Compact 4.0 SP1 supporting .NET Framework 4.0 and later. It includes both 32-bit and 64-bit native support. SQL CE targets occasionally connected applications and applications with an embedded database. It is free to download and redistribute. The [MSDN documentation is available here](https://msdn.microsoft.com/library/ms172448.aspx)
 
-You can use Visual Studio 2017 version 15.3 or newer (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
+You can use Visual Studio 2015 or newer (including the free Community Edition) combined with my free [SQL Server Compact Toolbox extension](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox) for SQL CE development. In addition I have a [SQL Server Compact related blog](http://erikej.blogspot.dk) and a [number of open source tools and libraries](http://erikej.github.io/SqlCeToolbox/) to help you make the most of SQL Server Compact.
 
 When using the SQL Server Compact EF Core provider, there are [a few limitations for migrations](https://github.com/ErikEJ/EntityFramework.SqlServerCompact/wiki/Limitations) you should be aware of. Most of these are a result of limitations in the underlying database engine and are not specific to EF Core. 
 
 The SQL Server Compact engine only supports a subset of the data types available on SQL Server, 18 in all, and this limits your possibility of mapping some .NET types directly to SQL Server Compact data types. You can get an overview of the supported data types in the SQL Server Compact Toolbox UI (download link above).
 
 ## Latest version of NuGet Package Manager and PowerShell
-Installing EF Core requires an up-to-date version of NuGet Package Manager. You can install the latest version from Visual Studio Gallery. Make sure you restart Visual Studio after installing the update.
+If you wish to use Visual Studio 2015, you must install [NuGet Package Manager version 3.6 or later](https://www.nuget.org/downloads)
 
-**Visual Studio 2017 Update 3 (15.3)** 
+If you wish to use Visual Studio 2017, you must use (Update 3 - version 15.3)[https://www.visualstudio.com/downloads/]  
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
