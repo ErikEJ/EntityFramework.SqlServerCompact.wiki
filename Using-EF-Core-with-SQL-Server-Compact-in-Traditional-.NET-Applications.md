@@ -10,7 +10,7 @@ The SQL Server Compact engine only supports a subset of the data types available
 ## Latest version of NuGet Package Manager and PowerShell
 If you wish to use Visual Studio 2015, you must install [NuGet Package Manager version 3.6 or later](https://www.nuget.org/downloads)
 
-If you wish to use Visual Studio 2017, you must use (Update 3 - version 15.3)[https://www.visualstudio.com/downloads/]  
+If you wish to use Visual Studio 2017, you must use [Update 3 - version 15.3](https://www.visualstudio.com/downloads/)  
 
 [Latest version of Windows PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=40855) - only required on Windows 8.0/Windows Server 2012 and earlier
 
